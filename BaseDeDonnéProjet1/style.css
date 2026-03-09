@@ -1,0 +1,294 @@
+/* =========================================
+   POLICES ET RESET
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400&display=swap');
+
+.titleG{
+    font-size: 10rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -4px;
+    line-height: 0.8;
+    margin-bottom: 20px;
+    color: #5e4b3f;
+    width: 100%;
+}
+
+.phrase {
+    font-size: 1.2rem;
+    color: #5e4b3f;
+    margin-bottom: 40px;
+}
+
+
+body {
+    background-color: #f0eee2; 
+    color: #5e4b3f; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   HEADER (LOGO & BOUTONS)
+========================================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.5rem 5%;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #af9877;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.btn {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #5e4b3f;
+    cursor: pointer;
+}
+
+/* Bouton Inscription (Header) - COULEUR FIXE */
+.btn-signup {
+    color: #5e4b3f;
+    background-color: #987d6c;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    border: 1px solid #7d675a;
+    transition: none;
+}
+
+.btn-signup:hover {
+    background-color: #987d6c !important;
+    color: #5e4b3f !important;
+}
+
+/*Label */
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #000; /* Texte noir */
+    margin-bottom: 5px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box; /* Pour que la case ne dépasse pas du cadre */
+}
+
+.error-box {
+    background: #ffebee;
+     color: #c62828;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #c62828;
+            font-weight: bold;
+        }
+/* =========================================
+   PAGES CONNEXION & INSCRIPTION
+   ========================================= */
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+.auth-container h2 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+/* Labels noirs au-dessus des cases */
+.form-label {
+    display: block;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 8px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: #0a0a0a;
+    background: #fff;
+    border: 1px solid #000;
+    border-radius: 4px;
+    outline: none;
+}
+
+/* Boutons Se Connecter / S'inscrire - COULEUR FIXE */
+.btn-submit {
+    width: 100%;
+    background-color: #ad9180;
+    color: #c9ae9e;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 1rem;
+    border: 1px solid #5e4b3f;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: none;
+}
+
+.btn-submit:hover {
+    background-color: #ad9180 !important;
+    color: #c9ae9e !important;
+}
+
+.toggle-link {
+    color: #5e4b3f;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.toggle-link:hover {
+    text-decoration: none !important;
+}
+
+/* =========================================
+   PAGE PANIER / SHOP
+   ========================================= */
+.main-container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+.shop-section {
+    flex: 2;
+}
+
+.cart-section {
+    flex: 1;
+    background-color: #fff;
+    padding: 2rem;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #5e4b3f;
+    padding-bottom: 0.5rem;
+}
+
+/* SUPPRESSION DES BOXES : On utilise des lignes de séparation */
+.article-item {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #ccc; /* Ligne simple */
+    background-color: transparent !important;
+    transition: none;
+}
+
+/* Empêche le fond de devenir blanc/gris au survol */
+.article-item:hover {
+    background-color: transparent !important;
+}
+
+.article-info {
+    margin-left: 15px;
+}
+
+.article-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: block;
+}
+
+.article-price {
+    color: #5e4b3f;
+    font-weight: 600;
+}
+
+/* BOUTON AJOUTER - NOIR ET BLANC FIXE */
+.btn-add {
+    margin-top: 2rem;
+    width: 100%;
+    background-color: #000 !important;
+    color: #fff !important;
+    padding: 1rem;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: none;
+}
+
+.btn-add:hover {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.cart-list {
+    list-style: none;
+}
+
+.cart-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* =========================================
+   ALERTS / ERREURS
+   ========================================= */
+.error-box, .error-message {
+    background: #ffebee;
+    color: #462a1d;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #391717;
+    text-align: center;
+}
